@@ -1,0 +1,303 @@
+/* X-Small devices (portrait phones, less than 576px) */
+@media (max-width: 320px) {
+  .navbar-nav {
+    background: #000;
+  }
+  .chooseHead h3,
+  .aboutText h2 {
+    font-size: 24px;
+    line-height: 26px;
+  }
+
+  .achivementBox .achBox {
+    padding: 30px;
+  }
+
+  .awardPart {
+    gap: 0px !important;
+  }
+
+  .aboutAward h5 {
+    font-size: 16px;
+  }
+
+  .aboutIcon {
+    width: 40px;
+    height: 40px;
+    line-height: 40px;
+    font-size: 20px;
+  }
+
+  .aboutIconText h5 {
+    font-size: 16px;
+  }
+
+  .aboutIconText h4 {
+    font-size: 20px;
+    line-height: 20px;
+  }
+
+  .aboutBtn {
+    padding: 8px 15px;
+    font-size: 12px;
+    line-height: 18px;
+    margin-bottom: 30px;
+  }
+
+  .choosePart {
+    padding: 30px 0px;
+  }
+
+  .chooseIcon {
+    width: 40px;
+    height: 40px;
+    line-height: 40px;
+    font-size: 20px;
+  }
+
+  .chooseHead h3 {
+    font-size: 20px;
+  }
+
+  .priceUpperPart p {
+    font-size: 12px;
+  }
+
+  .priceBtn {
+    padding: 8px 15px;
+    font-size: 14px;
+  }
+
+  .quotePart {
+    padding: 30px 0px;
+  }
+
+  .aboutIconText h5 {
+    font-size: 14px;
+  }
+
+  .aboutIconText h4 {
+    font-size: 18px;
+    line-height: 18px;
+  }
+
+  .quoteForm {
+    padding: 20px;
+    margin-top: 40px;
+  }
+
+  .teamPart {
+    padding: 30px 0px;
+  }
+
+  .blogText h4 a {
+    font-size: 18px;
+  }
+
+  .blogText p {
+    font-size: 14px;
+  }
+
+  .sliderImage {
+    padding: 0 !important;
+  }
+
+  .ftAbout form button {
+    font-size: 12px;
+  }
+}
+
+/* Small devices (landscape phones, 576px and up) */
+@media (min-width: 320.1px) and (max-width: 576px) {
+  .navbar-nav {
+    background: #000;
+  }
+
+  .achivementBox {
+    margin-top: -150px;
+  }
+  .boxIcon {
+    width: 40px;
+    height: 40px;
+    line-height: 40px;
+    font-size: 20px;
+  }
+
+  .boxText p {
+    font-size: 14px;
+  }
+
+  .boxText h2 {
+    font-size: 30px;
+  }
+
+  .achivementBox .achBox {
+    padding: 16px;
+  }
+
+  .aboutImage {
+    margin-top: 30px;
+  }
+
+  .aboutText h2 {
+    font-size: 26px;
+    line-height: 30px;
+  }
+
+  .choosePart {
+    padding: 50px 0px;
+  }
+
+  .chooseHead h3 {
+    font-size: 26px;
+    line-height: 26px;
+  }
+
+  .serviceBox {
+    padding: 20px;
+  }
+
+  .chooseIcon {
+    width: 50px;
+    height: 50px;
+    line-height: 50px;
+    font-size: 22px;
+  }
+
+  .chooseBox p {
+    color: #000;
+    font-size: 16px;
+    margin-bottom: 20px;
+    line-height: 22px;
+  }
+
+  .quoteForm {
+    margin-top: 30px;
+  }
+
+  .sliderImage {
+    padding: 0 !important;
+  }
+}
+
+/* Medium devices (tablets, 768px and up)  */
+@media (min-width: 576.1px) and (max-width: 768px) {
+  .navbar-nav {
+    max-width: 100%;
+    background: #000;
+  }
+
+  .bannerSlider .carousel-caption h5 {
+    font-size: 20px;
+    line-height: 20px;
+  }
+
+  .achivementBox .achBox {
+    padding: 20px;
+  }
+
+  .achivementBox {
+    margin-top: -110px;
+  }
+
+  .boxIcon {
+    width: 60px;
+    height: 60px;
+    line-height: 60px;
+  }
+
+  .bannerSlider .carousel-caption h1 {
+    font-size: 30px;
+    line-height: 30px;
+  }
+
+  .boxText h2 {
+    font-size: 40px;
+  }
+
+  .aboutImage {
+    margin-top: 30px;
+  }
+
+  .choseItemBox {
+    display: flex !important;
+    gap: 10px;
+  }
+
+  .choosePart {
+    padding: 50px 0px;
+  }
+
+  .alignItem {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+
+  .quoteForm {
+    margin-top: 30px;
+  }
+
+  .chooseHead h3 {
+    font-size: 30px;
+    line-height: 30px;
+  }
+}
+
+/* Large devices (desktops, 992px and up)  */
+@media (min-width: 768.1px) and (max-width: 992px) {
+  .achivementBox {
+    margin-top: -130px;
+    z-index: 1000;
+  }
+
+  .bannerSlider .carousel-caption h1 {
+    font-size: 40px;
+    line-height: 40px;
+  }
+
+  .achivementBox .achBox {
+    padding: 30px;
+  }
+
+  .choseItemBox {
+    margin-top: 0 !important;
+  }
+
+  .choosePart {
+    padding: 60px 0px;
+  }
+}
+
+/* X-Large devices (large desktops, 1200px and up) */
+@media (min-width: 992.1px) and (max-width: 1200px) {
+  .achivementBox {
+    margin-top: -130px;
+    z-index: 1000;
+  }
+  .achivementBox .achBox {
+    padding: 30px;
+  }
+
+  .bannerSlider .carousel-caption h1 {
+    font-size: 40px;
+    line-height: 40px;
+  }
+
+  .bannerSlider .slideBtn {
+    display: inline-block;
+    margin-bottom: 50px !important;
+  }
+
+  .choseItemBox {
+    margin-top: 0 !important;
+  }
+
+  .choosePart {
+    padding: 60px 0px;
+  }
+}
+
+/* XX-Large devices (larger desktops, 1400px and up) */
+@media (min-width: 1200.1px) and (min-width: 1400px) {
+}
